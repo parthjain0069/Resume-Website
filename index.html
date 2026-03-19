@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parth Jain | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Parth.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <h1>Parth Jain <br><span>Building ideas into impact</span></h1>
+    <p>
+      BBA student at IIM Bangalore specializing in Digital Marketing & Entrepreneurship.
+      Passionate about innovation, strategy, and solving real-world problems.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#experience" class="btn primary">View Experience</a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="glow-circle"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <h2>About</h2>
+  <p>
+    I am a driven and curious individual with a strong interest in digital marketing,
+    entrepreneurship, and emerging technologies. I enjoy working in teams,
+    analyzing problems, and building innovative solutions that create value.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section reveal">
+  <h2>Education</h2>
+
+  <div class="card reveal">
+    <h3>IIM Bangalore</h3>
+    <span>BBA in Digital Marketing & Entrepreneurship • 2025 – 2028</span>
+    <p>Relevant Coursework: Marketing Management, Statistics, Entrepreneurship</p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section reveal">
+  <h2>Experience</h2>
+
+  <div class="card reveal">
+    <h3>Campus Hub</h3>
+    <span>Outreach Team Member • 2025</span>
+    <ul>
+      <li>Promoted college accessibility app and increased awareness</li>
+      <li>Collected and analyzed feedback from students</li>
+      <li>Helped improve engagement and user experience strategies</li>
+    </ul>
+  </div>
+
+  <div class="card reveal">
+    <h3>Garba Festival</h3>
+    <span>Team Member • 2024</span>
+    <ul>
+      <li>Managed audio-visual setup for 500+ attendees</li>
+      <li>Worked efficiently under tight timelines</li>
+      <li>Improved coordination and execution of event logistics</li>
+    </ul>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership" class="section reveal">
+  <h2>Leadership & Activities</h2>
+
+  <div class="card reveal">
+    <ul>
+      <li>Led partnership in Game of Shadows – National Finalist (2025)</li>
+      <li>Participated in Nova Competition at IIM Bangalore (2025)</li>
+      <li>Coordinated college events and outreach campaigns (2024)</li>
+      <li>Managed logistics for college fair with 600+ students (2023)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+  <h2>Skills</h2>
+
+  <div class="skills">
+    <span>PowerPoint</span>
+    <span>Canva</span>
+    <span>Communication</span>
+    <span>Problem-Solving</span>
+    <span>Analytical Thinking</span>
+    <span>Adaptability</span>
+    <span>Creative Collaboration</span>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section reveal">
+  <h2>Achievements</h2>
+
+  <div class="card reveal">
+    <ul>
+      <li>National Finalist – Game of Shadows (IIM Indore, 2025)</li>
+      <li>Runner-Up – Ignite Competition (2024)</li>
+      <li>Most Innovative Product – Mini Shark Tank (2023)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <h2>Contact</h2>
+  <p>Email: parthjain861@gmail.com</p>
+  <p>LinkedIn: linkedin.com/in/parth-jain-84466a322</p>
+</section>
+
+<footer>
+  © 2026 Parth Jain
+</footer>
+
+<!-- SCROLL ANIMATION -->
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll", () => {
+  reveals.forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+      el.classList.add("active");
+    }
+  });
+});
+</script>
+
+</body>
+</html>

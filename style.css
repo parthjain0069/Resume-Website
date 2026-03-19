@@ -1,0 +1,256 @@
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* =========================
+   VARIABLES
+========================= */
+:root {
+  --bg: #020617;
+  --bg-soft: #0b1220;
+  --text: #e5e7eb;
+  --subtle: #94a3b8;
+  --accent: #3b82f6;
+  --line: rgba(255,255,255,0.06);
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background: radial-gradient(circle at top, #0b1220, #020617 70%);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  position: sticky;
+  top: 0;
+  background: rgba(2,6,23,0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+nav a {
+  margin-left: 20px;
+  color: var(--subtle);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--text);
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 8%;
+}
+
+.hero-left {
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.hero span {
+  color: var(--accent);
+}
+
+.hero p {
+  margin: 20px 0;
+  color: var(--subtle);
+}
+
+/* HERO RIGHT VISUAL */
+.hero-right {
+  position: relative;
+}
+
+.glow-circle {
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, #3b82f6, transparent);
+  border-radius: 50%;
+  filter: blur(70px);
+  animation: float 6s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-right: 10px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: white;
+}
+
+.btn.secondary {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 10px rgba(59,130,246,0.5);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.section {
+  padding: 60px 8%;
+  border-top: 1px solid var(--line);
+}
+
+.section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   CARDS
+========================= */
+.card {
+  background: var(--bg-soft);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--line);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+/* TEXT */
+.card span {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--subtle);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--subtle);
+}
+
+.card ul {
+  padding-left: 18px;
+}
+
+.card li {
+  margin-bottom: 6px;
+  color: var(--subtle);
+}
+
+/* =========================
+   SKILLS
+========================= */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--subtle);
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: var(--subtle);
+  border-top: 1px solid var(--line);
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.6s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  nav {
+    display: none;
+  }
+}
